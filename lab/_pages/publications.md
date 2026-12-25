@@ -5,6 +5,12 @@ author_profile: false
 classes: wide
 ---
 
+## 2026
+
+**Speech Restoration & Mental Surveillance as Conflicting Ethical Concerns in Neural Speech-Decoding Research**<br>
+_Narayan Sankaran_ and Winston Chiong<br>
+_Hastings Center Report_, 2026. [DOI: 10.1002/hast.70090](https://doi.org/10.1002/hast.70090)
+
 ## 2024
 
 **Encoding of melody in the human auditory cortex**<br>
